@@ -1,0 +1,12 @@
+{
+  "name": "typemaster",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A guest-first touch typing learning platform",
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace @typemaster/frontend",
+    "dev:backend": "npm run dev --workspace @typemaster/backend",
+    "build": "npm run build --workspace @typemaster/frontend && npm run build --workspace @typemaster/backend"
+  }
+}
