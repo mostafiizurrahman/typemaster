@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MotionConfig } from "framer-motion";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
@@ -6,20 +7,27 @@ import { HomePage } from "@/pages/HomePage";
 import { DashboardPage } from "@/pages/DashboardPage";
 import { PlaceholderPage } from "@/pages/PlaceholderPage";
 
+const LearningPage = lazy(() => import("@/features/learning/LearningPage").then((module) => ({ default: module.LearningPage })));
+const StageLessonsPage = lazy(() => import("@/features/learning/LearningPage").then((module) => ({ default: module.StageLessonsPage })));
+const LessonPage = lazy(() => import("@/features/learning/LessonPage").then((module) => ({ default: module.LessonPage })));
+const TestPage = lazy(() => import("@/features/typing/TestPage").then((module) => ({ default: module.TestPage })));
+
 const queryClient = new QueryClient({
   defaultOptions: { queries: { refetchOnWindowFocus: false } },
 });
 
 function AppRoutes() {
-  return <BrowserRouter><Routes><Route element={<AppShell />}>
+  return <BrowserRouter><Suspense fallback={<div className="mx-auto max-w-5xl px-5 py-12 text-sm font-semibold text-muted sm:px-8" role="status">Opening your learning space…</div>}><Routes><Route element={<AppShell />}>
     <Route index element={<HomePage />} />
     <Route path="dashboard" element={<DashboardPage />} />
-    <Route path="learn" element={<PlaceholderPage title="Learn by doing." eyebrow="Learning academy" description="Build your touch typing foundation through short, guided lessons. We’ll begin with keyboard familiarity, then add new keys as your hands grow more comfortable." next="Learn" to="/dashboard" />} />
-    <Route path="test" element={<PlaceholderPage title="See where you are." eyebrow="Typing tests" description="A focused place to check in on your typing. Timed tests and result history will arrive in a later phase." next="Learn" to="/learn" />} />
+    <Route path="learn" element={<LearningPage />} />
+    <Route path="learn/stage/:stageId" element={<StageLessonsPage />} />
+    <Route path="learn/lesson/:lessonId" element={<LessonPage />} />
+    <Route path="test" element={<TestPage />} />
     <Route path="practice" element={<PlaceholderPage title="Make it a habit." eyebrow="Practice studio" description="Pick up a little practice whenever you have a few minutes. Smart drills and games will be added in a later phase." next="Learn" to="/learn" />} />
     <Route path="progress" element={<PlaceholderPage title="Notice your progress." eyebrow="Your progress" description="A steady record of your lessons, practice, and typing milestones will live here. Complete your first learning steps to get started." next="Learn" to="/learn" />} />
     <Route path="*" element={<Navigate to="/" replace />} />
-  </Route></Routes></BrowserRouter>;
+  </Route></Routes></Suspense></BrowserRouter>;
 }
 
 export default function App() {

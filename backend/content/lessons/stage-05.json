@@ -1,0 +1,609 @@
+{
+  "course": {
+    "id": "english-touch-typing",
+    "title": "English Touch Typing",
+    "description": "A guided path from keyboard foundations to confident, accurate typing."
+  },
+  "stage": {
+    "id": "stage-05",
+    "order": 5,
+    "title": "Numbers & Symbols",
+    "description": "Reach the number row and common symbols while keeping a relaxed return to home position."
+  },
+  "lessons": [
+    {
+      "id": "s05-l01",
+      "stageId": "stage-05",
+      "order": 1,
+      "title": "numbers 1 through 5",
+      "description": "Practice numbers 1 through 5 through number-row reaches, shifted symbols, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for numbers 1 through 5.",
+        "Use a relaxed rhythm while practicing number-row reaches, shifted symbols, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Reach 1 with the left pinky and 5 with the left index finger. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        ";",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Reach 1 with the left pinky and 5 with the left index finger.",
+        "Reach 6 with the right index finger and 0 with the right pinky.",
+        "Use the opposite hand's Shift key for symbols."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 89,
+        "minimumNetWpm": 3,
+        "minimumCorrectCharacters": 6
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Reach 1 with the left pinky and 5 with the left index finger. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with numbers 1 through 5.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "1 2 3 4 5   1 2 3 4 5"
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 89% accuracy and 6 correct keystrokes. The configured minimum net speed is 3 WPM.",
+          "assessmentText": "1 2 3 4 5; 6 7 8 9 0"
+        }
+      }
+    },
+    {
+      "id": "s05-l02",
+      "stageId": "stage-05",
+      "order": 2,
+      "title": "numbers 6 through 0",
+      "description": "Practice numbers 6 through 0 through number-row reaches, shifted symbols, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for numbers 6 through 0.",
+        "Use a relaxed rhythm while practicing number-row reaches, shifted symbols, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Reach 6 with the right index finger and 0 with the right pinky. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        ";",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Reach 1 with the left pinky and 5 with the left index finger.",
+        "Reach 6 with the right index finger and 0 with the right pinky.",
+        "Use the opposite hand's Shift key for symbols."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 89,
+        "minimumNetWpm": 3,
+        "minimumCorrectCharacters": 6
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Reach 6 with the right index finger and 0 with the right pinky. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with numbers 6 through 0.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "6 7 8 9 0   6 7 8 9 0"
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 89% accuracy and 6 correct keystrokes. The configured minimum net speed is 3 WPM.",
+          "assessmentText": "6 7 8 9 0; 1 2 3 4 5"
+        }
+      }
+    },
+    {
+      "id": "s05-l03",
+      "stageId": "stage-05",
+      "order": 3,
+      "title": "two-digit numbers",
+      "description": "Practice two-digit numbers through number-row reaches, shifted symbols, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for two-digit numbers.",
+        "Use a relaxed rhythm while practicing number-row reaches, shifted symbols, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for symbols. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "6",
+        "7",
+        "8",
+        "9",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Reach 1 with the left pinky and 5 with the left index finger.",
+        "Reach 6 with the right index finger and 0 with the right pinky.",
+        "Use the opposite hand's Shift key for symbols."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 89,
+        "minimumNetWpm": 3,
+        "minimumCorrectCharacters": 7
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for symbols. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with two-digit numbers.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "12 24 36 48 60"
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 89% accuracy and 7 correct keystrokes. The configured minimum net speed is 3 WPM.",
+          "assessmentText": "12 24 36 48 60 72 84 96"
+        }
+      }
+    },
+    {
+      "id": "s05-l04",
+      "stageId": "stage-05",
+      "order": 4,
+      "title": "dates and times",
+      "description": "Practice dates and times through number-row reaches, shifted symbols, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for dates and times.",
+        "Use a relaxed rhythm while practicing number-row reaches, shifted symbols, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Reach 1 with the left pinky and 5 with the left index finger. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "0",
+        "3",
+        "9",
+        ":",
+        "a",
+        "b",
+        "c",
+        "e",
+        "g",
+        "h",
+        "i",
+        "l",
+        "n",
+        "s",
+        "t",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Reach 1 with the left pinky and 5 with the left index finger.",
+        "Reach 6 with the right index finger and 0 with the right pinky.",
+        "Use the opposite hand's Shift key for symbols."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 89,
+        "minimumNetWpm": 3,
+        "minimumCorrectCharacters": 8
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Reach 1 with the left pinky and 5 with the left index finger. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with dates and times.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "At 9:30, the class begins."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 89% accuracy and 8 correct keystrokes. The configured minimum net speed is 3 WPM.",
+          "assessmentText": "At 9:30, the class begins."
+        }
+      }
+    },
+    {
+      "id": "s05-l05",
+      "stageId": "stage-05",
+      "order": 5,
+      "title": "common symbols",
+      "description": "Practice common symbols through number-row reaches, shifted symbols, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for common symbols.",
+        "Use a relaxed rhythm while practicing number-row reaches, shifted symbols, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Reach 6 with the right index finger and 0 with the right pinky. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        "!",
+        "#",
+        "$",
+        "%",
+        ",",
+        ".",
+        "@",
+        "a",
+        "c",
+        "d",
+        "e",
+        "h",
+        "i",
+        "n",
+        "r",
+        "t",
+        "w",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Reach 1 with the left pinky and 5 with the left index finger.",
+        "Reach 6 with the right index finger and 0 with the right pinky.",
+        "Use the opposite hand's Shift key for symbols."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 90,
+        "minimumNetWpm": 3,
+        "minimumCorrectCharacters": 10
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Reach 6 with the right index finger and 0 with the right pinky. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with common symbols.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Try !, @, #, $, and % with care."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 90% accuracy and 10 correct keystrokes. The configured minimum net speed is 3 WPM.",
+          "assessmentText": "Try !, @, #, $, and % with care."
+        }
+      }
+    },
+    {
+      "id": "s05-l06",
+      "stageId": "stage-05",
+      "order": 6,
+      "title": "shifted punctuation",
+      "description": "Practice shifted punctuation through number-row reaches, shifted symbols, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for shifted punctuation.",
+        "Use a relaxed rhythm while practicing number-row reaches, shifted symbols, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for symbols. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        ":",
+        "?",
+        "a",
+        "d",
+        "e",
+        "i",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Reach 1 with the left pinky and 5 with the left index finger.",
+        "Reach 6 with the right index finger and 0 with the right pinky.",
+        "Use the opposite hand's Shift key for symbols."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 90,
+        "minimumNetWpm": 4,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for symbols. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with shifted punctuation.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "A question? A pause: a steady return."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 90% accuracy and 12 correct keystrokes. The configured minimum net speed is 4 WPM.",
+          "assessmentText": "A question? A pause: a steady return."
+        }
+      }
+    },
+    {
+      "id": "s05-l07",
+      "stageId": "stage-05",
+      "order": 7,
+      "title": "brackets and parentheses",
+      "description": "Practice brackets and parentheses through number-row reaches, shifted symbols, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for brackets and parentheses.",
+        "Use a relaxed rhythm while practicing number-row reaches, shifted symbols, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Reach 1 with the left pinky and 5 with the left index finger. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        "(",
+        ")",
+        ".",
+        "[",
+        "]",
+        "a",
+        "c",
+        "d",
+        "e",
+        "h",
+        "k",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Reach 1 with the left pinky and 5 with the left index finger.",
+        "Reach 6 with the right index finger and 0 with the right pinky.",
+        "Use the opposite hand's Shift key for symbols."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 90,
+        "minimumNetWpm": 4,
+        "minimumCorrectCharacters": 10
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Reach 1 with the left pinky and 5 with the left index finger. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with brackets and parentheses.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Keep (each note) [easy to read]."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 90% accuracy and 10 correct keystrokes. The configured minimum net speed is 4 WPM.",
+          "assessmentText": "Keep (each note) [easy to read]."
+        }
+      }
+    },
+    {
+      "id": "s05-l08",
+      "stageId": "stage-05",
+      "order": 8,
+      "title": "currency symbols",
+      "description": "Practice currency symbols through number-row reaches, shifted symbols, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for currency symbols.",
+        "Use a relaxed rhythm while practicing number-row reaches, shifted symbols, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Reach 6 with the right index finger and 0 with the right pinky. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        "$",
+        ",",
+        ".",
+        "0",
+        "1",
+        "2",
+        "5",
+        "c",
+        "e",
+        "h",
+        "i",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Reach 1 with the left pinky and 5 with the left index finger.",
+        "Reach 6 with the right index finger and 0 with the right pinky.",
+        "Use the opposite hand's Shift key for symbols."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 90,
+        "minimumNetWpm": 4,
+        "minimumCorrectCharacters": 10
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Reach 6 with the right index finger and 0 with the right pinky. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with currency symbols.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "The price is $12.50, not $15.00."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 90% accuracy and 10 correct keystrokes. The configured minimum net speed is 4 WPM.",
+          "assessmentText": "The price is $12.50, not $15.00."
+        }
+      }
+    },
+    {
+      "id": "s05-l09",
+      "stageId": "stage-05",
+      "order": 9,
+      "title": "mixed number phrases",
+      "description": "Practice mixed number phrases through number-row reaches, shifted symbols, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for mixed number phrases.",
+        "Use a relaxed rhythm while practicing number-row reaches, shifted symbols, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for symbols. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "0",
+        "1",
+        "2",
+        "4",
+        "6",
+        "8",
+        "a",
+        "d",
+        "e",
+        "h",
+        "i",
+        "k",
+        "m",
+        "n",
+        "o",
+        "r",
+        "s",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Reach 1 with the left pinky and 5 with the left index finger.",
+        "Reach 6 with the right index finger and 0 with the right pinky.",
+        "Use the opposite hand's Shift key for symbols."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 91,
+        "minimumNetWpm": 4,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for symbols. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with mixed number phrases.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Room 204 has 18 desks and 6 windows."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 91% accuracy and 12 correct keystrokes. The configured minimum net speed is 4 WPM.",
+          "assessmentText": "Room 204 has 18 desks and 6 windows."
+        }
+      }
+    },
+    {
+      "id": "s05-l10",
+      "stageId": "stage-05",
+      "order": 10,
+      "title": "numbers and symbols review",
+      "description": "Practice numbers and symbols review through number-row reaches, shifted symbols, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for numbers and symbols review.",
+        "Use a relaxed rhythm while practicing number-row reaches, shifted symbols, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Reach 1 with the left pinky and 5 with the left index finger. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "/",
+        "1",
+        "2",
+        "3",
+        "4",
+        "8",
+        "a",
+        "d",
+        "e",
+        "h",
+        "i",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Reach 1 with the left pinky and 5 with the left index finger.",
+        "Reach 6 with the right index finger and 0 with the right pinky.",
+        "Use the opposite hand's Shift key for symbols."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 91,
+        "minimumNetWpm": 4,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Reach 1 with the left pinky and 5 with the left index finger. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with numbers and symbols review.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "On 4/12, 28 learners shared 3 ideas."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 91% accuracy and 12 correct keystrokes. The configured minimum net speed is 4 WPM.",
+          "assessmentText": "On 4/12, 28 learners shared 3 ideas."
+        }
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # TypeMaster Database Schema
 
-Phase 1 uses PostgreSQL through Prisma. Lesson content remains in JSON files in a later phase; Phase 1 creates only the guest identity needed for the application foundation.
+TypeMaster uses PostgreSQL through Prisma. The course, stage, and lesson metadata plus user progress and typing aggregates are persisted. Lesson instructions and passages remain in backend JSON files.
 
 ## `guests`
 
@@ -13,7 +13,25 @@ Phase 1 uses PostgreSQL through Prisma. Lesson content remains in JSON files in 
 | `last_seen_at` | Timestamp | Defaults to current time | Last successful guest lookup |
 | `expires_at` | Timestamp | Indexed, not nullable | Credential/session expiry |
 
-The Prisma model is `Guest`, mapped to the `guests` table. A guest lookup requires a valid, unexpired cookie credential. Guest progress and related tables are intentionally deferred to later phases.
+The Prisma model is `Guest`, mapped to the `guests` table. A guest lookup requires a valid, unexpired cookie credential.
+
+## Learning and typing tables
+
+| Model / table | Main fields | Purpose |
+| --- | --- | --- |
+| `Course` / `courses` | `id`, `title`, `description` | Seeded course identity and summary |
+| `Stage` / `stages` | `id`, `courseId`, `order`, `title`, `description` | Ordered curriculum stages |
+| `Lesson` / `lessons` | `id`, `stageId`, `order`, `title`, `minimumAccuracy`, `minimumNetWpm`, `minimumCorrectChars`, `estimatedMinutes` | Lesson metadata and configurable unlock/completion criteria; lesson text stays in JSON |
+| `LessonProgress` / `lesson_progress` | `guestId`, `lessonId`, `status`, `attempts`, best accuracy/WPM, timestamps | Guest-specific lesson progress; unique per guest and lesson |
+| `TypingTestResult` / `typing_test_results` | guest, optional lesson, idempotency ID, mode, target length, input counts, elapsed time, recomputed WPM and accuracy | Aggregate test or assessment result, without raw text |
+| `WpmSample` / `wpm_samples` | `testResultId`, `second`, `wpm` | One derived net WPM sample per whole elapsed second |
+| `BigramTiming` / `bigram_timings` | `guestId`, `testResultId`, previous/current key, interval | Timing between consecutive evaluated character keys |
+
+The backend checks the transient ordered keystroke event sequence against the server-owned test prompt or lesson assessment text, then discards the sequence. Persisted bigram records contain only adjacent key pairs and intervals.
+
+## Lesson JSON content
+
+Files live in `backend/content/lessons/stage-01.json` through `stage-08.json`. Each file contains one stage and ten lessons. A strict Zod schema verifies the required metadata and the exact three section keys: `Learn`, `Practice`, and `Check`.
 
 ## Connection and migration
 
@@ -23,11 +41,12 @@ Set `DATABASE_URL` in `backend/.env`, for example:
 postgresql://postgres:postgres@localhost:5432/typemaster?schema=public
 ```
 
-Generate the Prisma client and create/apply the development migration:
+Generate the Prisma client, apply migrations, and seed course/stage/lesson metadata from JSON:
 
 ```bash
 npm run db:generate --workspace @typemaster/backend
-npm run db:migrate --workspace @typemaster/backend
+npm run db:deploy --workspace @typemaster/backend
+npm run db:seed --workspace @typemaster/backend
 ```
 
 For a deployed environment, apply checked-in migrations with:

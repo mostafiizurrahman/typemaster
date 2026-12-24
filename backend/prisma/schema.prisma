@@ -14,7 +14,136 @@ model Guest {
   updatedAt      DateTime @updatedAt @map("updated_at")
   lastSeenAt     DateTime @default(now()) @map("last_seen_at")
   expiresAt      DateTime @map("expires_at")
+  lessonProgress LessonProgress[]
+  typingResults  TypingTestResult[]
+  bigramTimings  BigramTiming[]
 
   @@index([expiresAt])
   @@map("guests")
+}
+
+model Course {
+  id          String   @id
+  title       String
+  description String
+  stages      Stage[]
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  @@map("courses")
+}
+
+model Stage {
+  id          String   @id
+  courseId    String   @map("course_id")
+  order       Int
+  title       String
+  description String
+  course      Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  lessons     Lesson[]
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  @@unique([courseId, order])
+  @@map("stages")
+}
+
+model Lesson {
+  id                    String   @id
+  stageId               String   @map("stage_id")
+  order                 Int
+  title                 String
+  description           String
+  minimumAccuracy       Float    @default(85) @map("minimum_accuracy")
+  minimumNetWpm         Float    @default(0) @map("minimum_net_wpm")
+  minimumCorrectChars   Int      @default(5) @map("minimum_correct_chars")
+  estimatedMinutes      Int      @default(3) @map("estimated_minutes")
+  stage                 Stage    @relation(fields: [stageId], references: [id], onDelete: Cascade)
+  progress              LessonProgress[]
+  typingResults         TypingTestResult[]
+  createdAt             DateTime @default(now()) @map("created_at")
+  updatedAt             DateTime @updatedAt @map("updated_at")
+
+  @@unique([stageId, order])
+  @@map("lessons")
+}
+
+enum LessonProgressStatus {
+  IN_PROGRESS
+  COMPLETED
+}
+
+enum TypingTestMode {
+  TIMED
+  ASSESSMENT
+}
+
+model LessonProgress {
+  id             String                @id @default(uuid()) @db.Uuid
+  guestId        String                @db.Uuid @map("guest_id")
+  lessonId       String                @map("lesson_id")
+  status         LessonProgressStatus  @default(IN_PROGRESS)
+  attempts       Int                   @default(0)
+  bestNetWpm     Float                 @default(0) @map("best_net_wpm")
+  bestAccuracy   Float                 @default(0) @map("best_accuracy")
+  startedAt      DateTime              @default(now()) @map("started_at")
+  completedAt    DateTime?             @map("completed_at")
+  guest          Guest                 @relation(fields: [guestId], references: [id], onDelete: Cascade)
+  lesson         Lesson                @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([guestId, lessonId])
+  @@index([guestId, status])
+  @@map("lesson_progress")
+}
+
+model TypingTestResult {
+  id                   String          @id @default(uuid()) @db.Uuid
+  guestId              String          @db.Uuid @map("guest_id")
+  lessonId             String?         @map("lesson_id")
+  clientResultId       String          @map("client_result_id")
+  mode                 TypingTestMode
+  targetLength         Int             @map("target_length")
+  totalTypedCharacters Int             @map("total_typed_characters")
+  correctKeystrokes    Int             @map("correct_keystrokes")
+  incorrectKeystrokes  Int             @map("incorrect_keystrokes")
+  uncorrectedErrors    Int             @map("uncorrected_errors")
+  elapsedMs            Int             @map("elapsed_ms")
+  grossWpm             Float           @map("gross_wpm")
+  netWpm               Float           @map("net_wpm")
+  accuracy             Float
+  createdAt            DateTime        @default(now()) @map("created_at")
+  guest                Guest           @relation(fields: [guestId], references: [id], onDelete: Cascade)
+  lesson               Lesson?         @relation(fields: [lessonId], references: [id], onDelete: SetNull)
+  samples              WpmSample[]
+  bigramTimings        BigramTiming[]
+
+  @@unique([guestId, clientResultId])
+  @@index([guestId, createdAt])
+  @@map("typing_test_results")
+}
+
+model WpmSample {
+  id             String           @id @default(uuid()) @db.Uuid
+  testResultId   String           @db.Uuid @map("test_result_id")
+  second         Int
+  wpm            Float
+  testResult     TypingTestResult @relation(fields: [testResultId], references: [id], onDelete: Cascade)
+
+  @@unique([testResultId, second])
+  @@map("wpm_samples")
+}
+
+model BigramTiming {
+  id             String           @id @default(uuid()) @db.Uuid
+  guestId        String           @db.Uuid @map("guest_id")
+  testResultId   String           @db.Uuid @map("test_result_id")
+  previousKey    String           @map("previous_key")
+  currentKey     String           @map("current_key")
+  intervalMs     Int              @map("interval_ms")
+  createdAt      DateTime         @default(now()) @map("created_at")
+  guest          Guest            @relation(fields: [guestId], references: [id], onDelete: Cascade)
+  testResult     TypingTestResult @relation(fields: [testResultId], references: [id], onDelete: Cascade)
+
+  @@index([guestId, previousKey, currentKey])
+  @@map("bigram_timings")
 }

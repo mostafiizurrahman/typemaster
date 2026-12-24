@@ -1,0 +1,648 @@
+{
+  "course": {
+    "id": "english-touch-typing",
+    "title": "English Touch Typing",
+    "description": "A guided path from keyboard foundations to confident, accurate typing."
+  },
+  "stage": {
+    "id": "stage-08",
+    "order": 8,
+    "title": "Typing Mastery",
+    "description": "Bring every row, number, and punctuation skill together in longer, more varied passages."
+  },
+  "lessons": [
+    {
+      "id": "s08-l01",
+      "stageId": "stage-08",
+      "order": 1,
+      "title": "all-row review",
+      "description": "Practice all-row review through balanced rhythm, precision, and endurance, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for all-row review.",
+        "Use a relaxed rhythm while practicing balanced rhythm, precision, and endurance.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Keep the home row as your reference point. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Keep the home row as your reference point.",
+        "Use the opposite Shift key for capitals and symbols.",
+        "Keep a relaxed rhythm and let accuracy guide your pace."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 92,
+        "minimumNetWpm": 10,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Keep the home row as your reference point. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with all-row review.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Every row is familiar when your fingers return home."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 92% accuracy and 12 correct keystrokes. The configured minimum net speed is 10 WPM.",
+          "assessmentText": "Every row is familiar when your fingers return home."
+        }
+      }
+    },
+    {
+      "id": "s08-l02",
+      "stageId": "stage-08",
+      "order": 2,
+      "title": "punctuation consistency",
+      "description": "Practice punctuation consistency through balanced rhythm, precision, and endurance, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for punctuation consistency.",
+        "Use a relaxed rhythm while practicing balanced rhythm, precision, and endurance.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite Shift key for capitals and symbols. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "h",
+        "i",
+        "l",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Keep the home row as your reference point.",
+        "Use the opposite Shift key for capitals and symbols.",
+        "Keep a relaxed rhythm and let accuracy guide your pace."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 92,
+        "minimumNetWpm": 10,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite Shift key for capitals and symbols. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with punctuation consistency.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Accurate punctuation helps readers follow each idea."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 92% accuracy and 12 correct keystrokes. The configured minimum net speed is 10 WPM.",
+          "assessmentText": "Accurate punctuation helps readers follow each idea."
+        }
+      }
+    },
+    {
+      "id": "s08-l03",
+      "stageId": "stage-08",
+      "order": 3,
+      "title": "number and symbol flow",
+      "description": "Practice number and symbol flow through balanced rhythm, precision, and endurance, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for number and symbol flow.",
+        "Use a relaxed rhythm while practicing balanced rhythm, precision, and endurance.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Keep a relaxed rhythm and let accuracy guide your pace. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "1",
+        "2",
+        "4",
+        "5",
+        "8",
+        ":",
+        ";",
+        "a",
+        "b",
+        "c",
+        "e",
+        "g",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Keep the home row as your reference point.",
+        "Use the opposite Shift key for capitals and symbols.",
+        "Keep a relaxed rhythm and let accuracy guide your pace."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 92,
+        "minimumNetWpm": 10,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Keep a relaxed rhythm and let accuracy guide your pace. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with number and symbol flow.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Room 18 opens at 8:45; bring 2 clean pages."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 92% accuracy and 12 correct keystrokes. The configured minimum net speed is 10 WPM.",
+          "assessmentText": "Room 18 opens at 8:45; bring 2 clean pages."
+        }
+      }
+    },
+    {
+      "id": "s08-l04",
+      "stageId": "stage-08",
+      "order": 4,
+      "title": "longer passages",
+      "description": "Practice longer passages through balanced rhythm, precision, and endurance, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for longer passages.",
+        "Use a relaxed rhythm while practicing balanced rhythm, precision, and endurance.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Keep the home row as your reference point. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "l",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "x",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Keep the home row as your reference point.",
+        "Use the opposite Shift key for capitals and symbols.",
+        "Keep a relaxed rhythm and let accuracy guide your pace."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 92,
+        "minimumNetWpm": 10,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Keep the home row as your reference point. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with longer passages.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "A longer passage rewards relaxed shoulders and patient focus."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 92% accuracy and 12 correct keystrokes. The configured minimum net speed is 10 WPM.",
+          "assessmentText": "A longer passage rewards relaxed shoulders and patient focus."
+        }
+      }
+    },
+    {
+      "id": "s08-l05",
+      "stageId": "stage-08",
+      "order": 5,
+      "title": "balanced rhythm",
+      "description": "Practice balanced rhythm through balanced rhythm, precision, and endurance, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for balanced rhythm.",
+        "Use a relaxed rhythm while practicing balanced rhythm, precision, and endurance.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite Shift key for capitals and symbols. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "e",
+        "g",
+        "h",
+        "l",
+        "m",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Keep the home row as your reference point.",
+        "Use the opposite Shift key for capitals and symbols.",
+        "Keep a relaxed rhythm and let accuracy guide your pace."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 93,
+        "minimumNetWpm": 10,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite Shift key for capitals and symbols. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with balanced rhythm.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Let your rhythm stay even as each sentence changes."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 93% accuracy and 12 correct keystrokes. The configured minimum net speed is 10 WPM.",
+          "assessmentText": "Let your rhythm stay even as each sentence changes."
+        }
+      }
+    },
+    {
+      "id": "s08-l06",
+      "stageId": "stage-08",
+      "order": 6,
+      "title": "precision at pace",
+      "description": "Practice precision at pace through balanced rhythm, precision, and endurance, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for precision at pace.",
+        "Use a relaxed rhythm while practicing balanced rhythm, precision, and endurance.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Keep a relaxed rhythm and let accuracy guide your pace. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "g",
+        "h",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Keep the home row as your reference point.",
+        "Use the opposite Shift key for capitals and symbols.",
+        "Keep a relaxed rhythm and let accuracy guide your pace."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 93,
+        "minimumNetWpm": 11,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Keep a relaxed rhythm and let accuracy guide your pace. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with precision at pace.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Precision grows when you notice errors and correct them calmly."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 93% accuracy and 12 correct keystrokes. The configured minimum net speed is 11 WPM.",
+          "assessmentText": "Precision grows when you notice errors and correct them calmly."
+        }
+      }
+    },
+    {
+      "id": "s08-l07",
+      "stageId": "stage-08",
+      "order": 7,
+      "title": "mixed content",
+      "description": "Practice mixed content through balanced rhythm, precision, and endurance, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for mixed content.",
+        "Use a relaxed rhythm while practicing balanced rhythm, precision, and endurance.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Keep the home row as your reference point. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "g",
+        "h",
+        "i",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "x",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Keep the home row as your reference point.",
+        "Use the opposite Shift key for capitals and symbols.",
+        "Keep a relaxed rhythm and let accuracy guide your pace."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 93,
+        "minimumNetWpm": 11,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Keep the home row as your reference point. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with mixed content.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Mix letters, numbers, and punctuation without looking down."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 93% accuracy and 12 correct keystrokes. The configured minimum net speed is 11 WPM.",
+          "assessmentText": "Mix letters, numbers, and punctuation without looking down."
+        }
+      }
+    },
+    {
+      "id": "s08-l08",
+      "stageId": "stage-08",
+      "order": 8,
+      "title": "comfortable endurance",
+      "description": "Practice comfortable endurance through balanced rhythm, precision, and endurance, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for comfortable endurance.",
+        "Use a relaxed rhythm while practicing balanced rhythm, precision, and endurance.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite Shift key for capitals and symbols. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Keep the home row as your reference point.",
+        "Use the opposite Shift key for capitals and symbols.",
+        "Keep a relaxed rhythm and let accuracy guide your pace."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 93,
+        "minimumNetWpm": 11,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite Shift key for capitals and symbols. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with comfortable endurance.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Build comfortable endurance with short, regular sessions."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 93% accuracy and 12 correct keystrokes. The configured minimum net speed is 11 WPM.",
+          "assessmentText": "Build comfortable endurance with short, regular sessions."
+        }
+      }
+    },
+    {
+      "id": "s08-l09",
+      "stageId": "stage-08",
+      "order": 9,
+      "title": "final rehearsal",
+      "description": "Practice final rehearsal through balanced rhythm, precision, and endurance, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for final rehearsal.",
+        "Use a relaxed rhythm while practicing balanced rhythm, precision, and endurance.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Keep a relaxed rhythm and let accuracy guide your pace. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        ";",
+        "a",
+        "c",
+        "d",
+        "e",
+        "h",
+        "i",
+        "k",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Keep the home row as your reference point.",
+        "Use the opposite Shift key for capitals and symbols.",
+        "Keep a relaxed rhythm and let accuracy guide your pace."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 94,
+        "minimumNetWpm": 11,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Keep a relaxed rhythm and let accuracy guide your pace. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with final rehearsal.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "You have practiced the keys; now trust your hands."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 94% accuracy and 12 correct keystrokes. The configured minimum net speed is 11 WPM.",
+          "assessmentText": "You have practiced the keys; now trust your hands."
+        }
+      }
+    },
+    {
+      "id": "s08-l10",
+      "stageId": "stage-08",
+      "order": 10,
+      "title": "mastery assessment",
+      "description": "Practice mastery assessment through balanced rhythm, precision, and endurance, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for mastery assessment.",
+        "Use a relaxed rhythm while practicing balanced rhythm, precision, and endurance.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Keep the home row as your reference point. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Keep the home row as your reference point.",
+        "Use the opposite Shift key for capitals and symbols.",
+        "Keep a relaxed rhythm and let accuracy guide your pace."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 94,
+        "minimumNetWpm": 11,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Keep the home row as your reference point. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with mastery assessment.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Typing mastery is careful movement, clear writing, and steady confidence."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 94% accuracy and 12 correct keystrokes. The configured minimum net speed is 11 WPM.",
+          "assessmentText": "Typing mastery is careful movement, clear writing, and steady confidence."
+        }
+      }
+    }
+  ]
+}

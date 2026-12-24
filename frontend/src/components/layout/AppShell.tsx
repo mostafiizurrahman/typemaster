@@ -3,6 +3,7 @@ import { NavLink, Outlet, Link } from "react-router-dom";
 import { BookOpen, ChartNoAxesCombined, Command, FlaskConical, Gamepad2, Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useGuestSession } from "@/hooks/useGuestSession";
+import { FocusModeContext } from "@/components/layout/FocusModeContext";
 
 const navigation = [
   { label: "Learn", to: "/learn", icon: BookOpen },
@@ -13,11 +14,13 @@ const navigation = [
 
 export function AppShell() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [focusMode, setFocusMode] = useState(false);
   const guestQuery = useGuestSession();
 
   return (
+    <FocusModeContext.Provider value={{ focusMode, setFocusMode }}>
     <div className="min-h-screen bg-canvas text-ink">
-      <header className="sticky top-0 z-30 border-b border-line/80 bg-canvas/90 backdrop-blur-xl">
+      <header className={cn("sticky top-0 z-30 border-b border-line/80 bg-canvas/90 backdrop-blur-xl transition-opacity duration-300", focusMode && "opacity-20 hover:opacity-100 focus-within:opacity-100")}>
         <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
           <Link to="/" className="flex items-center gap-2.5 rounded-xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-mint-100" aria-label="TypeMaster home">
             <span className="grid size-9 place-items-center rounded-xl bg-mint-600 text-white shadow-sm"><Command size={18} strokeWidth={2.5} /></span>
@@ -46,7 +49,7 @@ export function AppShell() {
 
       <main className="min-h-[calc(100vh-72px-96px)]"><Outlet /></main>
 
-      <footer className="border-t border-line bg-white/70">
+      <footer className={cn("border-t border-line bg-white/70 transition-opacity duration-300", focusMode && "opacity-20")}>
         <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10">
           <p>Small steps. Steady hands. Your own pace.</p>
           <p aria-live="polite" className="min-h-4">
@@ -55,5 +58,6 @@ export function AppShell() {
         </div>
       </footer>
     </div>
+    </FocusModeContext.Provider>
   );
 }

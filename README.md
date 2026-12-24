@@ -2,9 +2,9 @@
 
 TypeMaster is a guest-first typing learning platform. The repository keeps its React frontend and Express API in separate applications so each can be installed, started, and deployed independently.
 
-## Phase 1 status
+## Phase 2 status
 
-Phase 1 establishes the application foundation: the responsive four-item navigation, homepage with a small typing preview, starter dashboard, future-module route shells, guest session API, PostgreSQL guest model, and project documentation. The route shells are intentionally limited to navigation and phase context.
+Phase 1 established the app foundation and guest session. Phase 2 adds the typing engine, US QWERTY keyboard guide, an eight-stage academy with 80 JSON lessons, lesson progress, assessment checks, and saved typing results.
 
 ## Requirements
 
@@ -34,6 +34,7 @@ Phase 1 establishes the application foundation: the responsive four-item navigat
    ```bash
    npm run db:generate --workspace @typemaster/backend
    npm run db:migrate --workspace @typemaster/backend
+   npm run db:seed --workspace @typemaster/backend
    ```
 
 4. Configure the frontend API URL if the API does not use its default:
@@ -63,11 +64,13 @@ The frontend defaults to `http://localhost:5173`; the API defaults to `http://lo
 ```bash
 npm run build --workspace @typemaster/frontend
 npm run build --workspace @typemaster/backend
+npm test --workspace @typemaster/frontend
 npm test --workspace @typemaster/backend
+RUN_DB_INTEGRATION=1 DATABASE_URL='postgresql://postgres:postgres@localhost:5432/typemaster?schema=public' npm run test:integration --workspace @typemaster/backend
 curl http://localhost:4000/api/v1/health
 ```
 
-`/api/v1/health` checks the PostgreSQL connection and returns HTTP 503 through the centralized error response when the database is unavailable.
+`/api/v1/health` checks the PostgreSQL connection and returns HTTP 500 through the centralized error response when the database is unavailable. Set `RUN_DB_INTEGRATION=1` for the persistence integration suite; it expects a migrated and seeded disposable PostgreSQL database.
 
 ## Guest privacy and recovery
 
@@ -79,6 +82,7 @@ For a cross-site production frontend/API deployment, set `COOKIE_SAME_SITE=none`
 
 - `frontend/` — React, TypeScript, Vite, Tailwind CSS, shadcn/ui primitives, Router, and TanStack Query.
 - `backend/` — Express, TypeScript, Zod, Prisma, PostgreSQL, guest session, and REST API.
+- `backend/content/lessons/` — eight structured JSON files with ten lessons each.
 - `docs/` — master SRS, API reference, database notes, and phase roadmap.
 
 See [API documentation](docs/API-DOCUMENTATION.md), [database schema](docs/DATABASE-SCHEMA.md), and [development roadmap](docs/DEVELOPMENT-ROADMAP.md).

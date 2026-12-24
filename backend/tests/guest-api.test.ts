@@ -72,7 +72,7 @@ describe("Phase 1 API", () => {
   });
 
   it("uses the consistent not-found error envelope", async () => {
-    const response = await request(app).get("/api/v1/not-a-route");
+    const response = await request(app).get("/api/v1/not-a-route").set("Cookie", `typemaster_guest=${"a".repeat(43)}`);
     expect(response.status).toBe(404);
     expect(response.body.error.code).toBe("ROUTE_NOT_FOUND");
   });

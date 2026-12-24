@@ -1,0 +1,613 @@
+{
+  "course": {
+    "id": "english-touch-typing",
+    "title": "English Touch Typing",
+    "description": "A guided path from keyboard foundations to confident, accurate typing."
+  },
+  "stage": {
+    "id": "stage-04",
+    "order": 4,
+    "title": "Sentence Builder",
+    "description": "Turn accurate key movement into clear sentences with spaces, capitals, and punctuation."
+  },
+  "lessons": [
+    {
+      "id": "s04-l01",
+      "stageId": "stage-04",
+      "order": 1,
+      "title": "capital letters",
+      "description": "Practice capital letters through sentence rhythm, spacing, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for capital letters.",
+        "Use a relaxed rhythm while practicing sentence rhythm, spacing, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for a capital letter. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "e",
+        "h",
+        "i",
+        "l",
+        "n",
+        "p",
+        "r",
+        "s",
+        "t",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for a capital letter.",
+        "Use the right pinky for the apostrophe and semicolon area.",
+        "Use the right index finger for the space bar only when it feels natural; thumbs are preferred."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 88,
+        "minimumNetWpm": 2,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for a capital letter. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with capital letters.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Start each sentence with a capital letter."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 88% accuracy and 12 correct keystrokes. The configured minimum net speed is 2 WPM.",
+          "assessmentText": "Start each sentence with a capital letter."
+        }
+      }
+    },
+    {
+      "id": "s04-l02",
+      "stageId": "stage-04",
+      "order": 2,
+      "title": "steady spaces",
+      "description": "Practice steady spaces through sentence rhythm, spacing, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for steady spaces.",
+        "Use a relaxed rhythm while practicing sentence rhythm, spacing, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the right pinky for the apostrophe and semicolon area. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "h",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "v",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for a capital letter.",
+        "Use the right pinky for the apostrophe and semicolon area.",
+        "Use the right index finger for the space bar only when it feels natural; thumbs are preferred."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 88,
+        "minimumNetWpm": 2,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the right pinky for the apostrophe and semicolon area. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with steady spaces.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Leave one calm space between each word."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 88% accuracy and 12 correct keystrokes. The configured minimum net speed is 2 WPM.",
+          "assessmentText": "Leave one calm space between each word."
+        }
+      }
+    },
+    {
+      "id": "s04-l03",
+      "stageId": "stage-04",
+      "order": 3,
+      "title": "periods",
+      "description": "Practice periods through sentence rhythm, spacing, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for periods.",
+        "Use a relaxed rhythm while practicing sentence rhythm, spacing, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the right index finger for the space bar only when it feels natural; thumbs are preferred. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "g",
+        "h",
+        "i",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for a capital letter.",
+        "Use the right pinky for the apostrophe and semicolon area.",
+        "Use the right index finger for the space bar only when it feels natural; thumbs are preferred."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 88,
+        "minimumNetWpm": 2,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the right index finger for the space bar only when it feels natural; thumbs are preferred. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with periods.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "A short thought can end with a period."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 88% accuracy and 12 correct keystrokes. The configured minimum net speed is 2 WPM.",
+          "assessmentText": "A short thought can end with a period."
+        }
+      }
+    },
+    {
+      "id": "s04-l04",
+      "stageId": "stage-04",
+      "order": 4,
+      "title": "commas",
+      "description": "Practice commas through sentence rhythm, spacing, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for commas.",
+        "Use a relaxed rhythm while practicing sentence rhythm, spacing, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for a capital letter. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "h",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for a capital letter.",
+        "Use the right pinky for the apostrophe and semicolon area.",
+        "Use the right index finger for the space bar only when it feels natural; thumbs are preferred."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 88,
+        "minimumNetWpm": 2,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for a capital letter. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with commas.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Small pauses, clear commas, steady hands."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 88% accuracy and 12 correct keystrokes. The configured minimum net speed is 2 WPM.",
+          "assessmentText": "Small pauses, clear commas, steady hands."
+        }
+      }
+    },
+    {
+      "id": "s04-l05",
+      "stageId": "stage-04",
+      "order": 5,
+      "title": "questions",
+      "description": "Practice questions through sentence rhythm, spacing, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for questions.",
+        "Use a relaxed rhythm while practicing sentence rhythm, spacing, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the right pinky for the apostrophe and semicolon area. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        "?",
+        "a",
+        "c",
+        "e",
+        "h",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "s",
+        "t",
+        "u",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for a capital letter.",
+        "Use the right pinky for the apostrophe and semicolon area.",
+        "Use the right index finger for the space bar only when it feels natural; thumbs are preferred."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 89,
+        "minimumNetWpm": 2,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the right pinky for the apostrophe and semicolon area. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with questions.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Can you type this question smoothly?"
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 89% accuracy and 12 correct keystrokes. The configured minimum net speed is 2 WPM.",
+          "assessmentText": "Can you type this question smoothly?"
+        }
+      }
+    },
+    {
+      "id": "s04-l06",
+      "stageId": "stage-04",
+      "order": 6,
+      "title": "apostrophes",
+      "description": "Practice apostrophes through sentence rhythm, spacing, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for apostrophes.",
+        "Use a relaxed rhythm while practicing sentence rhythm, spacing, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the right index finger for the space bar only when it feels natural; thumbs are preferred. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        "'",
+        ".",
+        ";",
+        "a",
+        "c",
+        "e",
+        "f",
+        "i",
+        "k",
+        "m",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for a capital letter.",
+        "Use the right pinky for the apostrophe and semicolon area.",
+        "Use the right index finger for the space bar only when it feels natural; thumbs are preferred."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 89,
+        "minimumNetWpm": 3,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the right index finger for the space bar only when it feels natural; thumbs are preferred. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with apostrophes.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "It's okay to pause; accuracy comes first."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 89% accuracy and 12 correct keystrokes. The configured minimum net speed is 3 WPM.",
+          "assessmentText": "It's okay to pause; accuracy comes first."
+        }
+      }
+    },
+    {
+      "id": "s04-l07",
+      "stageId": "stage-04",
+      "order": 7,
+      "title": "mixed punctuation",
+      "description": "Practice mixed punctuation through sentence rhythm, spacing, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for mixed punctuation.",
+        "Use a relaxed rhythm while practicing sentence rhythm, spacing, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for a capital letter. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "h",
+        "k",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "t",
+        "u",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for a capital letter.",
+        "Use the right pinky for the apostrophe and semicolon area.",
+        "Use the right index finger for the space bar only when it feels natural; thumbs are preferred."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 89,
+        "minimumNetWpm": 3,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for a capital letter. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with mixed punctuation.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Read, breathe, type, and check your rhythm."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 89% accuracy and 12 correct keystrokes. The configured minimum net speed is 3 WPM.",
+          "assessmentText": "Read, breathe, type, and check your rhythm."
+        }
+      }
+    },
+    {
+      "id": "s04-l08",
+      "stageId": "stage-04",
+      "order": 8,
+      "title": "short paragraphs",
+      "description": "Practice short paragraphs through sentence rhythm, spacing, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for short paragraphs.",
+        "Use a relaxed rhythm while practicing sentence rhythm, spacing, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the right pinky for the apostrophe and semicolon area. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "e",
+        "f",
+        "i",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for a capital letter.",
+        "Use the right pinky for the apostrophe and semicolon area.",
+        "Use the right index finger for the space bar only when it feels natural; thumbs are preferred."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 89,
+        "minimumNetWpm": 3,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the right pinky for the apostrophe and semicolon area. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with short paragraphs.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "A clear sentence is easier to follow."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 89% accuracy and 12 correct keystrokes. The configured minimum net speed is 3 WPM.",
+          "assessmentText": "A clear sentence is easier to follow."
+        }
+      }
+    },
+    {
+      "id": "s04-l09",
+      "stageId": "stage-04",
+      "order": 9,
+      "title": "sentence flow",
+      "description": "Practice sentence flow through sentence rhythm, spacing, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for sentence flow.",
+        "Use a relaxed rhythm while practicing sentence rhythm, spacing, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the right index finger for the space bar only when it feels natural; thumbs are preferred. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "a",
+        "d",
+        "e",
+        "h",
+        "k",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "x",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for a capital letter.",
+        "Use the right pinky for the apostrophe and semicolon area.",
+        "Use the right index finger for the space bar only when it feels natural; thumbs are preferred."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 90,
+        "minimumNetWpm": 3,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the right index finger for the space bar only when it feels natural; thumbs are preferred. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with sentence flow.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Keep your eyes on the text, not your hands."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 90% accuracy and 12 correct keystrokes. The configured minimum net speed is 3 WPM.",
+          "assessmentText": "Keep your eyes on the text, not your hands."
+        }
+      }
+    },
+    {
+      "id": "s04-l10",
+      "stageId": "stage-04",
+      "order": 10,
+      "title": "sentence assessment",
+      "description": "Practice sentence assessment through sentence rhythm, spacing, and punctuation, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for sentence assessment.",
+        "Use a relaxed rhythm while practicing sentence rhythm, spacing, and punctuation.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for a capital letter. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "g",
+        "h",
+        "i",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "w",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for a capital letter.",
+        "Use the right pinky for the apostrophe and semicolon area.",
+        "Use the right index finger for the space bar only when it feels natural; thumbs are preferred."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 90,
+        "minimumNetWpm": 3,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for a capital letter. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with sentence assessment.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Good typing grows with patient practice."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 90% accuracy and 12 correct keystrokes. The configured minimum net speed is 3 WPM.",
+          "assessmentText": "Good typing grows with patient practice."
+        }
+      }
+    }
+  ]
+}

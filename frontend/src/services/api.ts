@@ -4,6 +4,63 @@ export type Guest = {
   expiresAt: string;
 };
 
+export type LessonCriteria = {
+  minimumAccuracy: number;
+  minimumNetWpm: number;
+  minimumCorrectCharacters: number;
+};
+
+export type LessonContent = {
+  course: { id: string; title: string };
+  stage: { id: string; title: string; order: number };
+  id: string;
+  stageId: string;
+  order: number;
+  title: string;
+  description: string;
+  learningObjectives: string[];
+  instructions: string;
+  targetKeys: string[];
+  recommendedFingers: string[];
+  estimatedMinutes: number;
+  completionCriteria: LessonCriteria;
+  sections: {
+    Learn: { instructions: string; objectives: string[] };
+    Practice: { instructions: string; text: string };
+    Check: { instructions: string; assessmentText: string };
+  };
+  unlocked: boolean;
+  progress: { status: "LOCKED" | "IN_PROGRESS" | "COMPLETED"; attempts: number; bestAccuracy: number | null; bestNetWpm: number | null; completedAt: string | null };
+};
+
+export type LessonSummary = {
+  id: string;
+  order: number;
+  title: string;
+  description: string;
+  estimatedMinutes: number;
+  unlocked: boolean;
+  status: "LOCKED" | "IN_PROGRESS" | "COMPLETED";
+  attempts: number;
+  bestAccuracy: number | null;
+  bestNetWpm: number | null;
+  completedAt: string | null;
+};
+
+export type LearningStage = {
+  id: string;
+  order: number;
+  title: string;
+  description: string;
+  unlocked: boolean;
+  completed: boolean;
+  completedLessons: number;
+  totalLessons: number;
+  lessons: LessonSummary[];
+};
+
+export type Course = { id: string; title: string; description: string; stages: LearningStage[] };
+
 type ApiEnvelope<T> = { data: T };
 
 export class ApiError extends Error {
@@ -50,4 +107,78 @@ export async function createGuest(): Promise<Guest> {
 
 export async function getHealth() {
   return request<ApiEnvelope<{ status: string; database: string; timestamp: string }>>("/api/v1/health");
+}
+
+export type TypingTestPrompt = { id: string; text: string; durationOptions: number[] };
+
+export async function getTypingTestPrompt(): Promise<TypingTestPrompt> {
+  const result = await request<ApiEnvelope<TypingTestPrompt>>("/api/v1/typing-tests/prompt");
+  return result.data;
+}
+
+export async function getCourses(): Promise<Course[]> {
+  const result = await request<ApiEnvelope<Course[]>>("/api/v1/courses");
+  return result.data;
+}
+
+export async function getLesson(lessonId: string): Promise<LessonContent> {
+  const result = await request<ApiEnvelope<LessonContent>>(`/api/v1/lessons/${encodeURIComponent(lessonId)}`);
+  return result.data;
+}
+
+export async function startLesson(lessonId: string) {
+  const result = await request<ApiEnvelope<{ lessonId: string; status: string; startedAt: string }>>(`/api/v1/lessons/${encodeURIComponent(lessonId)}/start`, { method: "POST", body: "{}" });
+  return result.data;
+}
+
+export type TypingTestSubmission = {
+  clientResultId: string;
+  mode: "timed" | "assessment";
+  lessonId?: string;
+  promptId?: string;
+  durationSeconds?: number;
+  endReason: "complete" | "timeout";
+  elapsedMs: number;
+  inputEvents: Array<{ kind: "character" | "backspace"; character?: string; elapsedMs: number }>;
+};
+
+export type SavedTypingResult = {
+  id: string;
+  mode: "TIMED" | "ASSESSMENT";
+  targetLength: number;
+  totalTypedCharacters: number;
+  correctKeystrokes: number;
+  incorrectKeystrokes: number;
+  uncorrectedErrors: number;
+  elapsedMs: number;
+  grossWpm: number;
+  netWpm: number;
+  accuracy: number;
+  samples: Array<{ second: number; wpm: number }>;
+  bigramTimings: Array<{ previousKey: string; currentKey: string; intervalMs: number }>;
+};
+
+export async function submitTypingResult(result: TypingTestSubmission): Promise<SavedTypingResult> {
+  const { clientResultId, mode, lessonId, promptId, durationSeconds, endReason, elapsedMs, inputEvents } = result;
+  const response = await request<ApiEnvelope<SavedTypingResult>>("/api/v1/typing-tests", {
+    method: "POST",
+    body: JSON.stringify({ clientResultId, mode, lessonId, promptId, durationSeconds, endReason, elapsedMs, inputEvents }),
+  });
+  return response.data;
+}
+
+export type LessonCompletion = {
+  kind: "completed";
+  passed: boolean;
+  criteria: LessonCriteria;
+  result: { accuracy: number; netWpm: number; correctKeystrokes: number };
+  progress: { status: "IN_PROGRESS" | "COMPLETED"; attempts: number; bestAccuracy: number; bestNetWpm: number; completedAt: string | null };
+};
+
+export async function completeLesson(lessonId: string, typingTestResultId: string): Promise<LessonCompletion> {
+  const response = await request<ApiEnvelope<LessonCompletion>>(`/api/v1/lessons/${encodeURIComponent(lessonId)}/complete`, {
+    method: "POST",
+    body: JSON.stringify({ typingTestResultId }),
+  });
+  return response.data;
 }

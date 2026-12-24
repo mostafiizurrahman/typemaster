@@ -1,0 +1,634 @@
+{
+  "course": {
+    "id": "english-touch-typing",
+    "title": "English Touch Typing",
+    "description": "A guided path from keyboard foundations to confident, accurate typing."
+  },
+  "stage": {
+    "id": "stage-07",
+    "order": 7,
+    "title": "Professional Typing",
+    "description": "Practice realistic workplace text, names, numbers, and punctuation with dependable accuracy."
+  },
+  "lessons": [
+    {
+      "id": "s07-l01",
+      "stageId": "stage-07",
+      "order": 1,
+      "title": "clear document phrases",
+      "description": "Practice clear document phrases through clear workplace writing and reliable corrections, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for clear document phrases.",
+        "Use a relaxed rhythm while practicing clear workplace writing and reliable corrections.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for capitals. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "b",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "v",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for capitals.",
+        "Use your assigned fingers for punctuation and number-row reaches.",
+        "Correct errors with Backspace, then return your eyes to the passage."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 91,
+        "minimumNetWpm": 8,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for capitals. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with clear document phrases.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Please review the notes before the meeting."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 91% accuracy and 12 correct keystrokes. The configured minimum net speed is 8 WPM.",
+          "assessmentText": "Please review the notes before the meeting."
+        }
+      }
+    },
+    {
+      "id": "s07-l02",
+      "stageId": "stage-07",
+      "order": 2,
+      "title": "names and titles",
+      "description": "Practice names and titles through clear workplace writing and reliable corrections, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for names and titles.",
+        "Use a relaxed rhythm while practicing clear workplace writing and reliable corrections.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use your assigned fingers for punctuation and number-row reaches. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "d",
+        "e",
+        "h",
+        "i",
+        "j",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for capitals.",
+        "Use your assigned fingers for punctuation and number-row reaches.",
+        "Correct errors with Backspace, then return your eyes to the passage."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 91,
+        "minimumNetWpm": 8,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use your assigned fingers for punctuation and number-row reaches. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with names and titles.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Jordan Lee will share the revised outline."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 91% accuracy and 12 correct keystrokes. The configured minimum net speed is 8 WPM.",
+          "assessmentText": "Jordan Lee will share the revised outline."
+        }
+      }
+    },
+    {
+      "id": "s07-l03",
+      "stageId": "stage-07",
+      "order": 3,
+      "title": "email-style sentences",
+      "description": "Practice email-style sentences through clear workplace writing and reliable corrections, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for email-style sentences.",
+        "Use a relaxed rhythm while practicing clear workplace writing and reliable corrections.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Correct errors with Backspace, then return your eyes to the passage. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "h",
+        "i",
+        "j",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for capitals.",
+        "Use your assigned fingers for punctuation and number-row reaches.",
+        "Correct errors with Backspace, then return your eyes to the passage."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 91,
+        "minimumNetWpm": 8,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Correct errors with Backspace, then return your eyes to the passage. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with email-style sentences.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "The project update is ready for your review."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 91% accuracy and 12 correct keystrokes. The configured minimum net speed is 8 WPM.",
+          "assessmentText": "The project update is ready for your review."
+        }
+      }
+    },
+    {
+      "id": "s07-l04",
+      "stageId": "stage-07",
+      "order": 4,
+      "title": "business vocabulary",
+      "description": "Practice business vocabulary through clear workplace writing and reliable corrections, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for business vocabulary.",
+        "Use a relaxed rhythm while practicing clear workplace writing and reliable corrections.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for capitals. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "h",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for capitals.",
+        "Use your assigned fingers for punctuation and number-row reaches.",
+        "Correct errors with Backspace, then return your eyes to the passage."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 91,
+        "minimumNetWpm": 8,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for capitals. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with business vocabulary.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "We will compare the results on Friday."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 91% accuracy and 12 correct keystrokes. The configured minimum net speed is 8 WPM.",
+          "assessmentText": "We will compare the results on Friday."
+        }
+      }
+    },
+    {
+      "id": "s07-l05",
+      "stageId": "stage-07",
+      "order": 5,
+      "title": "numbers in context",
+      "description": "Practice numbers in context through clear workplace writing and reliable corrections, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for numbers in context.",
+        "Use a relaxed rhythm while practicing clear workplace writing and reliable corrections.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use your assigned fingers for punctuation and number-row reaches. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "2",
+        "4",
+        "a",
+        "c",
+        "d",
+        "e",
+        "h",
+        "i",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for capitals.",
+        "Use your assigned fingers for punctuation and number-row reaches.",
+        "Correct errors with Backspace, then return your eyes to the passage."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 92,
+        "minimumNetWpm": 8,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 3,
+      "sections": {
+        "Learn": {
+          "instructions": "Use your assigned fingers for punctuation and number-row reaches. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with numbers in context.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "The schedule lists 4 sessions across 2 weeks."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 92% accuracy and 12 correct keystrokes. The configured minimum net speed is 8 WPM.",
+          "assessmentText": "The schedule lists 4 sessions across 2 weeks."
+        }
+      }
+    },
+    {
+      "id": "s07-l06",
+      "stageId": "stage-07",
+      "order": 6,
+      "title": "quotes and parentheses",
+      "description": "Practice quotes and parentheses through clear workplace writing and reliable corrections, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for quotes and parentheses.",
+        "Use a relaxed rhythm while practicing clear workplace writing and reliable corrections.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Correct errors with Backspace, then return your eyes to the passage. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for capitals.",
+        "Use your assigned fingers for punctuation and number-row reaches.",
+        "Correct errors with Backspace, then return your eyes to the passage."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 92,
+        "minimumNetWpm": 9,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Correct errors with Backspace, then return your eyes to the passage. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with quotes and parentheses.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "The guide says, \"Check each detail before sending.\""
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 92% accuracy and 12 correct keystrokes. The configured minimum net speed is 9 WPM.",
+          "assessmentText": "The guide says, \"Check each detail before sending.\""
+        }
+      }
+    },
+    {
+      "id": "s07-l07",
+      "stageId": "stage-07",
+      "order": 7,
+      "title": "paragraph structure",
+      "description": "Practice paragraph structure through clear workplace writing and reliable corrections, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for paragraph structure.",
+        "Use a relaxed rhythm while practicing clear workplace writing and reliable corrections.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for capitals. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "a",
+        "c",
+        "e",
+        "h",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for capitals.",
+        "Use your assigned fingers for punctuation and number-row reaches.",
+        "Correct errors with Backspace, then return your eyes to the passage."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 92,
+        "minimumNetWpm": 9,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for capitals. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with paragraph structure.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Our team met twice, then wrote a clear summary."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 92% accuracy and 12 correct keystrokes. The configured minimum net speed is 9 WPM.",
+          "assessmentText": "Our team met twice, then wrote a clear summary."
+        }
+      }
+    },
+    {
+      "id": "s07-l08",
+      "stageId": "stage-07",
+      "order": 8,
+      "title": "careful corrections",
+      "description": "Practice careful corrections through clear workplace writing and reliable corrections, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for careful corrections.",
+        "Use a relaxed rhythm while practicing clear workplace writing and reliable corrections.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use your assigned fingers for punctuation and number-row reaches. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "a",
+        "c",
+        "e",
+        "h",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "y",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for capitals.",
+        "Use your assigned fingers for punctuation and number-row reaches.",
+        "Correct errors with Backspace, then return your eyes to the passage."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 92,
+        "minimumNetWpm": 9,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use your assigned fingers for punctuation and number-row reaches. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with careful corrections.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "Correct a small typo, then continue with care."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 92% accuracy and 12 correct keystrokes. The configured minimum net speed is 9 WPM.",
+          "assessmentText": "Correct a small typo, then continue with care."
+        }
+      }
+    },
+    {
+      "id": "s07-l09",
+      "stageId": "stage-07",
+      "order": 9,
+      "title": "accuracy under pace",
+      "description": "Practice accuracy under pace through clear workplace writing and reliable corrections, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for accuracy under pace.",
+        "Use a relaxed rhythm while practicing clear workplace writing and reliable corrections.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Correct errors with Backspace, then return your eyes to the passage. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ",",
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "h",
+        "i",
+        "l",
+        "m",
+        "n",
+        "r",
+        "s",
+        "t",
+        "u",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for capitals.",
+        "Use your assigned fingers for punctuation and number-row reaches.",
+        "Correct errors with Backspace, then return your eyes to the passage."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 93,
+        "minimumNetWpm": 9,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Correct errors with Backspace, then return your eyes to the passage. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with accuracy under pace.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "The final draft includes dates, names, and useful details."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 93% accuracy and 12 correct keystrokes. The configured minimum net speed is 9 WPM.",
+          "assessmentText": "The final draft includes dates, names, and useful details."
+        }
+      }
+    },
+    {
+      "id": "s07-l10",
+      "stageId": "stage-07",
+      "order": 10,
+      "title": "professional assessment",
+      "description": "Practice professional assessment through clear workplace writing and reliable corrections, then show what feels comfortable.",
+      "learningObjectives": [
+        "Recognize the keys used for professional assessment.",
+        "Use a relaxed rhythm while practicing clear workplace writing and reliable corrections.",
+        "Apply the lesson in a short assessment."
+      ],
+      "instructions": "Use the opposite hand's Shift key for capitals. Keep your eyes on the text and return to the home row after each reach.",
+      "targetKeys": [
+        ".",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "k",
+        "l",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "space"
+      ],
+      "recommendedFingers": [
+        "Use the opposite hand's Shift key for capitals.",
+        "Use your assigned fingers for punctuation and number-row reaches.",
+        "Correct errors with Backspace, then return your eyes to the passage."
+      ],
+      "completionCriteria": {
+        "minimumAccuracy": 93,
+        "minimumNetWpm": 9,
+        "minimumCorrectCharacters": 12
+      },
+      "estimatedMinutes": 4,
+      "sections": {
+        "Learn": {
+          "instructions": "Use the opposite hand's Shift key for capitals. Keep your shoulders relaxed and let each finger return to a comfortable home position.",
+          "objectives": [
+            "Become familiar with professional assessment.",
+            "Type without looking down at the keyboard."
+          ]
+        },
+        "Practice": {
+          "instructions": "Try this passage at a comfortable pace. Accuracy comes before speed.",
+          "text": "A thoughtful pace keeps professional writing clear and accurate."
+        },
+        "Check": {
+          "instructions": "Type the assessment with at least 93% accuracy and 12 correct keystrokes. The configured minimum net speed is 9 WPM.",
+          "assessmentText": "A thoughtful pace keeps professional writing clear and accurate."
+        }
+      }
+    }
+  ]
+}
