@@ -109,10 +109,13 @@ export async function getHealth() {
   return request<ApiEnvelope<{ status: string; database: string; timestamp: string }>>("/api/v1/health");
 }
 
-export type TypingTestPrompt = { id: string; text: string; durationOptions: number[] };
+export type TestContentType = "QUOTE" | "PARAGRAPH" | "CUSTOM" | "NUMBERS" | "PUNCTUATION" | "MIXED" | "WORD_COUNT";
+export type TypingTestPrompt = { id: string; type: TestContentType; text: string; durationOptions: number[]; wordCountOptions: number[] };
 
-export async function getTypingTestPrompt(): Promise<TypingTestPrompt> {
-  const result = await request<ApiEnvelope<TypingTestPrompt>>("/api/v1/typing-tests/prompt");
+export async function getTypingTestPrompt(type: TestContentType = "PARAGRAPH", wordCount?: number): Promise<TypingTestPrompt> {
+  const query = new URLSearchParams({ type });
+  if (wordCount) query.set("wordCount", String(wordCount));
+  const result = await request<ApiEnvelope<TypingTestPrompt>>(`/api/v1/typing-tests/prompt?${query.toString()}`);
   return result.data;
 }
 
@@ -133,10 +136,15 @@ export async function startLesson(lessonId: string) {
 
 export type TypingTestSubmission = {
   clientResultId: string;
-  mode: "timed" | "assessment";
+  mode: "timed" | "word-count" | "assessment" | "practice";
+  testType?: TestContentType | "ASSESSMENT" | "PRACTICE";
   lessonId?: string;
   promptId?: string;
+  practiceSessionId?: string;
+  customText?: string;
+  targetText?: string;
   durationSeconds?: number;
+  wordCount?: number;
   endReason: "complete" | "timeout";
   elapsedMs: number;
   inputEvents: Array<{ kind: "character" | "backspace"; character?: string; elapsedMs: number }>;
@@ -144,7 +152,10 @@ export type TypingTestSubmission = {
 
 export type SavedTypingResult = {
   id: string;
-  mode: "TIMED" | "ASSESSMENT";
+  mode: "TIMED" | "WORD_COUNT" | "ASSESSMENT" | "PRACTICE";
+  testType: "QUOTE" | "PARAGRAPH" | "CUSTOM" | "NUMBERS" | "PUNCTUATION" | "MIXED" | "WORD_COUNT" | "ASSESSMENT" | "PRACTICE";
+  wordCount: number | null;
+  durationSeconds: number | null;
   targetLength: number;
   totalTypedCharacters: number;
   correctKeystrokes: number;
@@ -154,16 +165,93 @@ export type SavedTypingResult = {
   grossWpm: number;
   netWpm: number;
   accuracy: number;
+  createdAt: string;
   samples: Array<{ second: number; wpm: number }>;
-  bigramTimings: Array<{ previousKey: string; currentKey: string; intervalMs: number }>;
+  bigramTimings: Array<{ previousKey: string; currentKey: string; intervalMs: number; isCorrect?: boolean }>;
+  keyPerformance?: Array<{ key: string; correctCount: number; incorrectCount: number }>;
+  personalBest?: { previous: { id: string; netWpm: number; accuracy: number; grossWpm: number } | null; isNewBest: boolean; netWpmDifference: number | null };
 };
 
 export async function submitTypingResult(result: TypingTestSubmission): Promise<SavedTypingResult> {
-  const { clientResultId, mode, lessonId, promptId, durationSeconds, endReason, elapsedMs, inputEvents } = result;
+  const {
+    clientResultId,
+    mode,
+    testType,
+    lessonId,
+    promptId,
+    practiceSessionId,
+    customText,
+    targetText,
+    durationSeconds,
+    wordCount,
+    endReason,
+    elapsedMs,
+    inputEvents,
+  } = result;
   const response = await request<ApiEnvelope<SavedTypingResult>>("/api/v1/typing-tests", {
     method: "POST",
-    body: JSON.stringify({ clientResultId, mode, lessonId, promptId, durationSeconds, endReason, elapsedMs, inputEvents }),
+    body: JSON.stringify({ clientResultId, mode, testType, lessonId, promptId, practiceSessionId, customText, targetText, durationSeconds, wordCount, endReason, elapsedMs, inputEvents }),
   });
+  return response.data;
+}
+
+export type TypingHistoryItem = Omit<SavedTypingResult, "samples" | "bigramTimings" | "keyPerformance" | "personalBest"> & { _count: { samples: number; bigramTimings: number } };
+export type TypingHistoryPage = { items: TypingHistoryItem[]; nextCursor: string | null };
+
+export async function getTypingHistory(limit = 25, cursor?: string): Promise<TypingHistoryPage> {
+  const query = new URLSearchParams({ limit: String(limit) });
+  if (cursor) query.set("cursor", cursor);
+  const response = await request<ApiEnvelope<TypingHistoryPage>>(`/api/v1/typing-tests/history?${query.toString()}`);
+  return response.data;
+}
+
+export async function getTypingResult(resultId: string): Promise<SavedTypingResult> {
+  const response = await request<ApiEnvelope<SavedTypingResult>>(`/api/v1/typing-tests/${encodeURIComponent(resultId)}`);
+  return response.data;
+}
+
+export type KeyInsight = { key: string; correctCount: number; incorrectCount: number; attempts: number; accuracy: number };
+export type BigramInsight = { previousKey: string; currentKey: string; count: number; knownCount: number; averageIntervalMs: number; accuracy: number; incorrectCount: number };
+export type TypingAnalysis = {
+  resultCount: number;
+  weakKeys: KeyInsight[];
+  repeatedErrors: KeyInsight[];
+  slowBigrams: BigramInsight[];
+  lowAccuracyBigrams: BigramInsight[];
+  weakPunctuation: KeyInsight[];
+  weakNumbers: KeyInsight[];
+};
+
+export async function getTypingAnalysis(): Promise<TypingAnalysis> {
+  const response = await request<ApiEnvelope<TypingAnalysis>>("/api/v1/typing-tests/analysis");
+  return response.data;
+}
+
+export type PracticeStage = "KEYS" | "COMBINATIONS" | "WORDS" | "SENTENCES" | "ASSESSMENT" | "CUSTOM";
+export type PracticeRecommendations = {
+  stages: Array<{ id: Exclude<PracticeStage, "CUSTOM">; order: number; title: string; unlocked: boolean; completed: boolean; rationale: string }>;
+  customPracticeAvailable: boolean;
+  analysis: TypingAnalysis;
+};
+export type PracticeSessionData = { id: string; stage: PracticeStage; targetText: string; targetLength: number; createdAt: string };
+
+export async function getPracticeRecommendations(): Promise<PracticeRecommendations> {
+  const response = await request<ApiEnvelope<PracticeRecommendations>>("/api/v1/practice/recommendations");
+  return response.data;
+}
+
+export async function createPracticeSession(stage: PracticeStage, customText?: string): Promise<PracticeSessionData> {
+  const response = await request<ApiEnvelope<PracticeSessionData>>("/api/v1/practice/sessions", {
+    method: "POST",
+    body: JSON.stringify({ stage, ...(customText ? { customText } : {}) }),
+  });
+  return response.data;
+}
+
+export type PracticeSessionSummary = { id: string; stage: PracticeStage; createdAt: string; completedAt: string | null; result: { id: string; netWpm: number; accuracy: number; elapsedMs: number; createdAt: string } | null };
+
+export async function getPracticeSessions(): Promise<PracticeSessionSummary[]> {
+  const response = await request<ApiEnvelope<PracticeSessionSummary[]>>("/api/v1/practice/sessions");
   return response.data;
 }
 

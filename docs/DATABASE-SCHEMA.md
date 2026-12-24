@@ -23,11 +23,13 @@ The Prisma model is `Guest`, mapped to the `guests` table. A guest lookup requir
 | `Stage` / `stages` | `id`, `courseId`, `order`, `title`, `description` | Ordered curriculum stages |
 | `Lesson` / `lessons` | `id`, `stageId`, `order`, `title`, `minimumAccuracy`, `minimumNetWpm`, `minimumCorrectChars`, `estimatedMinutes` | Lesson metadata and configurable unlock/completion criteria; lesson text stays in JSON |
 | `LessonProgress` / `lesson_progress` | `guestId`, `lessonId`, `status`, `attempts`, best accuracy/WPM, timestamps | Guest-specific lesson progress; unique per guest and lesson |
-| `TypingTestResult` / `typing_test_results` | guest, optional lesson, idempotency ID, mode, target length, input counts, elapsed time, recomputed WPM and accuracy | Aggregate test or assessment result, without raw text |
+| `TypingTestResult` / `typing_test_results` | guest, optional lesson or practice session, idempotency ID, mode/type, word count or duration, target length, input counts, elapsed time, recomputed WPM and accuracy | Aggregate test, lesson assessment, or practice result, without raw passage text |
 | `WpmSample` / `wpm_samples` | `testResultId`, `second`, `wpm` | One derived net WPM sample per whole elapsed second |
-| `BigramTiming` / `bigram_timings` | `guestId`, `testResultId`, previous/current key, interval | Timing between consecutive evaluated character keys |
+| `BigramTiming` / `bigram_timings` | `guestId`, `testResultId`, previous/current key, interval, nullable correctness | Timing between consecutive evaluated character keys; correctness is unknown for Phase 2 history |
+| `KeyPerformance` / `key_performance` | `guestId`, `testResultId`, expected key, correct/incorrect counts | Per-result key accuracy summaries used to identify weak keys without retaining raw events |
+| `PracticeSession` / `practice_sessions` | guest, ordered stage, target hash, target length, timestamps | Practice progression and completion; generated/custom passages are not persisted |
 
-The backend checks the transient ordered keystroke event sequence against the server-owned test prompt or lesson assessment text, then discards the sequence. Persisted bigram records contain only adjacent key pairs and intervals.
+The backend checks the transient ordered keystroke event sequence against server-owned prompts, lesson assessment text, or a practice session hash, then discards the sequence. Custom test/practice passages are not persisted. Key-performance rows contain expected-key counts; bigram records contain adjacent entered-key pairs and timing, with correctness available for Phase 3 results.
 
 ## Lesson JSON content
 

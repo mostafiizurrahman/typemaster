@@ -72,7 +72,7 @@ Invalid and expired cookies are cleared. The frontend responds to a 401 by reque
 }
 ```
 
-Current error codes include `ROUTE_NOT_FOUND`, `VALIDATION_ERROR`, `INVALID_JSON`, `GUEST_CREDENTIAL_INVALID`, `GUEST_CREDENTIAL_EXPIRED`, `LESSON_LOCKED`, `LESSON_NOT_STARTED`, `INVALID_TYPING_INPUT`, `TYPING_PROMPT_NOT_FOUND`, and `INTERNAL_SERVER_ERROR`. A general API rate limit and a stricter guest-route rate limit are enabled.
+Current error codes include `ROUTE_NOT_FOUND`, `VALIDATION_ERROR`, `INVALID_JSON`, `GUEST_CREDENTIAL_INVALID`, `GUEST_CREDENTIAL_EXPIRED`, `LESSON_LOCKED`, `LESSON_NOT_STARTED`, `INVALID_TYPING_INPUT`, `TYPING_PROMPT_NOT_FOUND`, `TYPING_RESULT_NOT_FOUND`, `INVALID_PROMPT_TYPE`, `PRACTICE_STAGE_LOCKED`, `INVALID_CUSTOM_TEXT`, `PRACTICE_SESSION_NOT_FOUND`, and `INTERNAL_SERVER_ERROR`. A general API rate limit and a stricter guest-route rate limit are enabled.
 
 ## Learning academy
 
@@ -110,19 +110,50 @@ The result must be a saved assessment for the same guest and lesson. The backend
 
 ## Typing results
 
-### `GET /api/v1/typing-tests/prompt`
+### `GET /api/v1/typing-tests/prompt?type=PARAGRAPH`
 
-Returns the server-owned baseline test text, prompt ID, and supported duration options (`15`, `30`, `60`, and `120` seconds).
+Returns a server-owned `PARAGRAPH`, `QUOTE`, `NUMBERS`, `PUNCTUATION`, or `MIXED` prompt, its ID, the supported durations (`15`, `30`, `60`, and `120` seconds), and supported word counts (`10`, `25`, `50`, and `100`). Omit `type` to get a paragraph. Use `type=WORD_COUNT&wordCount=25` to get an exact-length word-count prompt. Custom text is entered in the frontend and sent only with its result.
 
 ### `POST /api/v1/typing-tests`
 
-Body contains `clientResultId` (UUID), `mode` (`timed` or `assessment`), the relevant `promptId` or `lessonId`, `endReason`, `elapsedMs`, optional timed `durationSeconds`, and ordered `inputEvents` (`character` or `backspace` with elapsed milliseconds). Character events are used transiently to recalculate the result against the server-owned prompt or lesson assessment text. Raw input events are not stored.
+Accepts these `mode` values:
 
-The server checks event order and bounds, recalculates correct/incorrect keystrokes, uncorrected errors, gross/net WPM, and accuracy, then derives per-second net WPM samples and bigram intervals. It stores aggregate result fields, WPM samples, and bigram key pairs. Reusing a guest's `clientResultId` returns the existing result instead of creating a duplicate.
+- `timed`: `testType` (`QUOTE`, `PARAGRAPH`, `CUSTOM`, `NUMBERS`, `PUNCTUATION`, or `MIXED`), `durationSeconds`, and either `promptId` or `customText`.
+- `word-count`: `wordCount` and the matching word prompt ID.
+- `assessment`: the Phase 2 `lessonId`.
+- `practice`: `practiceSessionId` and the returned practice `targetText`.
+
+All modes require `clientResultId` (UUID), `endReason`, `elapsedMs`, and ordered `inputEvents` (`character` or `backspace` with elapsed milliseconds). The server checks prompt/session ownership, passage length and completion, event order, event bounds, and timer expiry. It then recalculates the typing result. Custom passages and raw keystroke events are discarded after validation.
+
+The saved result contains the test type, optional word count or duration, aggregate WPM/accuracy/error values, per-second net WPM samples, bigram intervals and accuracy flags, and per-expected-key correct/incorrect counts. Reusing a guest's `clientResultId` returns the existing result instead of creating a duplicate.
 
 ### `GET /api/v1/typing-tests/:resultId`
 
-Returns the saved result and its WPM samples and bigram timings for the authenticated guest.
+Returns the saved result, actual WPM samples, per-key and bigram data, and comparison with the previous best result of the same type.
+
+### `GET /api/v1/typing-tests/history?limit=25&cursor=<result-id>`
+
+Returns persistent results for the authenticated guest in newest-first order. `limit` is `1` to `100`; `nextCursor` is `null` when there are no more pages.
+
+### `GET /api/v1/typing-tests/analysis`
+
+Aggregates actual saved test, assessment, and practice data into weak expected keys, repeated key errors, slow bigrams (average interval at least 250 ms), low-accuracy bigrams, weak punctuation, and weak numeric keys. Legacy bigrams created before Phase 3 have unknown accuracy and are excluded from low-accuracy classification.
+
+## Smart practice
+
+### `GET /api/v1/practice/recommendations`
+
+Returns the ordered `KEYS`, `COMBINATIONS`, `WORDS`, `SENTENCES`, and `ASSESSMENT` progression, lock/completion state, and data-derived analysis. With no saved results it recommends a clearly labeled starter drill and asks the guest to take a test to personalize later drills.
+
+### `POST /api/v1/practice/sessions`
+
+Start the next unlocked drill with `{ "stage": "KEYS" }`, or start custom practice with `{ "stage": "CUSTOM", "customText": "..." }`. The API returns the session ID and its generated target text. Custom text must contain 10 to 2,000 characters. The database stores a SHA-256 target hash and character count, not the passage.
+
+Practice results use `POST /api/v1/typing-tests` with `mode=practice`, `practiceSessionId`, and `targetText`. A successful result completes the practice session.
+
+### `GET /api/v1/practice/sessions?limit=25`
+
+Returns recent persisted practice session summaries and result metrics; passage text and target hashes are omitted.
 
 `Backspace`, Shift, navigation/control keys, pasted text, and composition text are not evaluated as character keystrokes. The browser sends only character and Backspace events for a completed test or assessment. Client event times are range-checked and monotonic; a fully adversarial client can still forge a complete event sequence, so results are suitable for guest learning records rather than high-stakes certification.
 

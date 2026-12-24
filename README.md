@@ -2,9 +2,9 @@
 
 TypeMaster is a guest-first typing learning platform. The repository keeps its React frontend and Express API in separate applications so each can be installed, started, and deployed independently.
 
-## Phase 2 status
+## Phase 3 status
 
-Phase 1 established the app foundation and guest session. Phase 2 adds the typing engine, US QWERTY keyboard guide, an eight-stage academy with 80 JSON lessons, lesson progress, assessment checks, and saved typing results.
+Phase 1 established the app foundation and guest session. Phase 2 added the typing engine, US QWERTY keyboard guide, eight-stage academy with 80 JSON lessons, lesson progress, assessment checks, and saved typing results. Phase 3 adds timed and word-count tests, quote/paragraph/custom/numbers/punctuation/mixed prompts, result analysis and history, and personalized practice built from saved key and bigram data.
 
 ## Requirements
 
@@ -83,6 +83,8 @@ For a cross-site production frontend/API deployment, set `COOKIE_SAME_SITE=none`
 - `frontend/` — React, TypeScript, Vite, Tailwind CSS, shadcn/ui primitives, Router, and TanStack Query.
 - `backend/` — Express, TypeScript, Zod, Prisma, PostgreSQL, guest session, and REST API.
 - `backend/content/lessons/` — eight structured JSON files with ten lessons each.
+- `frontend/src/features/typing/` — test setup, saved result analysis, and history.
+- `frontend/src/features/practice/` — data-driven drill progression and custom practice.
 - `docs/` — master SRS, API reference, database notes, and phase roadmap.
 
 See [API documentation](docs/API-DOCUMENTATION.md), [database schema](docs/DATABASE-SCHEMA.md), and [development roadmap](docs/DEVELOPMENT-ROADMAP.md).

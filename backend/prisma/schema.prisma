@@ -17,6 +17,8 @@ model Guest {
   lessonProgress LessonProgress[]
   typingResults  TypingTestResult[]
   bigramTimings  BigramTiming[]
+  keyPerformance KeyPerformance[]
+  practiceSessions PracticeSession[]
 
   @@index([expiresAt])
   @@map("guests")
@@ -75,7 +77,30 @@ enum LessonProgressStatus {
 
 enum TypingTestMode {
   TIMED
+  WORD_COUNT
   ASSESSMENT
+  PRACTICE
+}
+
+enum TypingTestType {
+  QUOTE
+  PARAGRAPH
+  CUSTOM
+  NUMBERS
+  PUNCTUATION
+  MIXED
+  WORD_COUNT
+  ASSESSMENT
+  PRACTICE
+}
+
+enum PracticeStage {
+  KEYS
+  COMBINATIONS
+  WORDS
+  SENTENCES
+  ASSESSMENT
+  CUSTOM
 }
 
 model LessonProgress {
@@ -102,7 +127,11 @@ model TypingTestResult {
   lessonId             String?         @map("lesson_id")
   clientResultId       String          @map("client_result_id")
   mode                 TypingTestMode
+  testType             TypingTestType  @default(PARAGRAPH) @map("test_type")
+  wordCount            Int?            @map("word_count")
+  practiceSessionId    String?         @unique @db.Uuid @map("practice_session_id")
   targetLength         Int             @map("target_length")
+  durationSeconds     Int?            @map("duration_seconds")
   totalTypedCharacters Int             @map("total_typed_characters")
   correctKeystrokes    Int             @map("correct_keystrokes")
   incorrectKeystrokes  Int             @map("incorrect_keystrokes")
@@ -116,6 +145,8 @@ model TypingTestResult {
   lesson               Lesson?         @relation(fields: [lessonId], references: [id], onDelete: SetNull)
   samples              WpmSample[]
   bigramTimings        BigramTiming[]
+  keyPerformance       KeyPerformance[]
+  practiceSession      PracticeSession? @relation(fields: [practiceSessionId], references: [id], onDelete: SetNull)
 
   @@unique([guestId, clientResultId])
   @@index([guestId, createdAt])
@@ -140,10 +171,41 @@ model BigramTiming {
   previousKey    String           @map("previous_key")
   currentKey     String           @map("current_key")
   intervalMs     Int              @map("interval_ms")
+  isCorrect      Boolean?         @map("is_correct")
   createdAt      DateTime         @default(now()) @map("created_at")
   guest          Guest            @relation(fields: [guestId], references: [id], onDelete: Cascade)
   testResult     TypingTestResult @relation(fields: [testResultId], references: [id], onDelete: Cascade)
 
   @@index([guestId, previousKey, currentKey])
   @@map("bigram_timings")
+}
+
+model KeyPerformance {
+  id               String           @id @default(uuid()) @db.Uuid
+  guestId          String           @db.Uuid @map("guest_id")
+  testResultId     String           @db.Uuid @map("test_result_id")
+  key              String
+  correctCount     Int              @default(0) @map("correct_count")
+  incorrectCount   Int              @default(0) @map("incorrect_count")
+  guest            Guest            @relation(fields: [guestId], references: [id], onDelete: Cascade)
+  testResult       TypingTestResult @relation(fields: [testResultId], references: [id], onDelete: Cascade)
+
+  @@unique([testResultId, key])
+  @@index([guestId, key])
+  @@map("key_performance")
+}
+
+model PracticeSession {
+  id           String        @id @default(uuid()) @db.Uuid
+  guestId      String        @db.Uuid @map("guest_id")
+  stage        PracticeStage
+  targetHash   String        @map("target_hash")
+  targetLength Int           @map("target_length")
+  createdAt    DateTime      @default(now()) @map("created_at")
+  completedAt  DateTime?     @map("completed_at")
+  guest        Guest         @relation(fields: [guestId], references: [id], onDelete: Cascade)
+  result       TypingTestResult?
+
+  @@index([guestId, stage, completedAt])
+  @@map("practice_sessions")
 }

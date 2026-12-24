@@ -15,10 +15,15 @@ import {
 
 export type CompletedTypingSession = {
   clientResultId: string;
-  mode: "timed" | "assessment";
+  mode: "timed" | "word-count" | "assessment" | "practice";
+  testType?: "QUOTE" | "PARAGRAPH" | "CUSTOM" | "NUMBERS" | "PUNCTUATION" | "MIXED" | "WORD_COUNT" | "ASSESSMENT" | "PRACTICE";
   lessonId?: string;
   promptId?: string;
+  practiceSessionId?: string;
+  customText?: string;
+  targetText?: string;
   durationSeconds?: number;
+  wordCount?: number;
   endReason: "complete" | "timeout";
   targetLength: number;
   totalTypedCharacters: number;
@@ -36,10 +41,14 @@ export type CompletedTypingSession = {
 
 type TypingSessionProps = {
   targetText: string;
-  mode: "timed" | "assessment" | "practice";
+  mode: "timed" | "word-count" | "assessment" | "practice";
+  testType?: CompletedTypingSession["testType"];
   durationSeconds?: number;
+  wordCount?: number;
+  customText?: string;
   lessonId?: string;
   promptId?: string;
+  practiceSessionId?: string;
   onComplete?: (result: CompletedTypingSession) => void | Promise<void>;
   onExit?: () => void;
   title?: string;
@@ -54,7 +63,7 @@ function formatNumber(value: number) {
   return Number.isFinite(value) ? value.toFixed(1) : "0.0";
 }
 
-export function TypingSession({ targetText, mode, durationSeconds, lessonId, promptId, onComplete, onExit, title }: TypingSessionProps) {
+export function TypingSession({ targetText, mode, testType, durationSeconds, wordCount, customText, lessonId, promptId, practiceSessionId, onComplete, onExit, title }: TypingSessionProps) {
   const duration = mode === "timed" ? durationSeconds ?? 60 : null;
   const [session, setSession] = useState(() => createTypingSession(targetText, duration));
   const sessionRef = useRef(session);
@@ -90,10 +99,14 @@ export function TypingSession({ targetText, mode, durationSeconds, lessonId, pro
     const metrics = getTypingMetrics(finished);
     return {
       clientResultId: resultIdRef.current,
-      mode: mode === "timed" ? "timed" : "assessment",
+      mode,
+      ...(testType ? { testType } : {}),
       ...(lessonId ? { lessonId } : {}),
       ...(promptId ? { promptId } : {}),
+      ...(practiceSessionId ? { practiceSessionId, targetText } : {}),
+      ...(customText ? { customText } : {}),
       ...(mode === "timed" ? { durationSeconds } : {}),
+      ...(mode === "word-count" ? { wordCount } : {}),
       endReason: finished.status === "expired" ? "timeout" : "complete",
       targetLength: finished.targetCharacters.length,
       totalTypedCharacters: metrics.totalTypedCharacters,
@@ -110,7 +123,7 @@ export function TypingSession({ targetText, mode, durationSeconds, lessonId, pro
         ? { kind: "character" as const, character: event.character, elapsedMs: Math.round(event.elapsedMs) }
         : { kind: "backspace" as const, elapsedMs: Math.round(event.elapsedMs) }),
     };
-  }, [durationSeconds, lessonId, mode, promptId]);
+  }, [customText, durationSeconds, lessonId, mode, practiceSessionId, promptId, testType, targetText, wordCount]);
 
   const saveResult = useCallback(async (finished: TypingSessionState) => {
     if (!onCompleteRef.current || submittedRef.current) return;
@@ -179,7 +192,7 @@ export function TypingSession({ targetText, mode, durationSeconds, lessonId, pro
 
   return <section className="mx-auto w-full max-w-5xl" aria-label="Typing session">
     <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-      <div><p className="text-xs font-extrabold uppercase tracking-[0.14em] text-mint-700">{mode === "assessment" ? "Lesson check" : mode === "practice" ? "Lesson practice" : "Typing test"}</p><h2 className="mt-1 font-display text-xl font-extrabold tracking-[-0.04em] text-ink">{title ?? (mode === "timed" ? `${duration} second test` : "Type the passage")}</h2></div>
+      <div><p className="text-xs font-extrabold uppercase tracking-[0.14em] text-mint-700">{mode === "assessment" ? "Lesson check" : mode === "practice" ? "Smart practice" : "Typing test"}</p><h2 className="mt-1 font-display text-xl font-extrabold tracking-[-0.04em] text-ink">{title ?? (mode === "timed" ? `${duration} second test` : mode === "word-count" ? `${wordCount} word test` : "Type the passage")}</h2></div>
       {onExit && <Button variant="ghost" size="sm" onClick={() => { applyUpdate((current) => cancelTypingSession(current, performance.now())); setFocusMode(false); onExit(); }}><ArrowLeft size={15} /> Exit</Button>}
     </div>
 
